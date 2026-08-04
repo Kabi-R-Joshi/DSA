@@ -4,13 +4,8 @@ class Solution {
         vector<int> put;
         while(x>0)
         {
-            put.push_back(x%10);
+            ans.push_back(x%10);
             x/=10;
-        }
-        reverse(put.begin(),put.end());
-        for(int i=0;i<put.size();i++)
-        {
-            ans.push_back(put[i]);
         }
     }
 public:
@@ -18,10 +13,11 @@ public:
     {
         int n=nums.size();
         vector<int> ans;
-        for(int i=0;i<n;i++)
+        for(int i=n-1;i>=0;i--)
         {
             solve(nums[i],ans);
         }
+        reverse(ans.begin(),ans.end());
         return ans;
         
     }
