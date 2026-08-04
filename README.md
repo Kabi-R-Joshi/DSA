@@ -62,4 +62,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2544-alternating-digit-sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/2544-alternating-digit-sum) |
 <!---LeetCode Topics End-->
