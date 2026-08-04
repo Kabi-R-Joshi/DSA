@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Kabi-R-Joshi/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Kabi-R-Joshi/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [3174-clear-digits](https://github.com/Kabi-R-Joshi/DSA/tree/master/3174-clear-digits) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -46,4 +47,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
+## String
+|  |
+| ------- |
+| [3174-clear-digits](https://github.com/Kabi-R-Joshi/DSA/tree/master/3174-clear-digits) |
+## Simulation
+|  |
+| ------- |
+| [3174-clear-digits](https://github.com/Kabi-R-Joshi/DSA/tree/master/3174-clear-digits) |
 <!---LeetCode Topics End-->
