@@ -6,34 +6,22 @@ public:
         {
             return 0;
         }
-        string s="";
-        while(n>0)
-        {
-            if(n&1)
-            {
-                s='1'+s;
-            }
-            else
-            {
-                s='0'+s;
-            }
-            n=n>>1;
-        }
     int curr=0;
     int ans=0;
-    int i=0;
-    while(i<s.length())
+    while(n>0)
     {
-        if(s[i]=='1')
+        if(n&1)
         {
-            ans=max(ans,curr);
+            if(curr>0)
+                ans=max(ans,curr);
             curr=1;
         }
         else
         {
-            curr++;
+            if(curr>0)
+                curr++;
         }
-        i++;
+        n>>=1;
     }
     return ans;
     }
