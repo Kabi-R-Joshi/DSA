@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Kabi-R-Joshi/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Kabi-R-Joshi/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 ## Matrix
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kabi-R-Joshi/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kabi-R-Joshi/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1927-sum-game](https://github.com/Kabi-R-Joshi/DSA/tree/master/1927-sum-game) |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [1927-sum-game](https://github.com/Kabi-R-Joshi/DSA/tree/master/1927-sum-game) |
 ## Backtracking
 |  |
@@ -143,4 +147,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kabi-R-Joshi/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+## Recursion
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
