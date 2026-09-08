@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Kabi-R-Joshi/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2032-two-out-of-three](https://github.com/Kabi-R-Joshi/DSA/tree/master/2032-two-out-of-three) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kabi-R-Joshi/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2206-divide-array-into-equal-pairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/2206-divide-array-into-equal-pairs) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Kabi-R-Joshi/DSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2974-minimum-number-game](https://github.com/Kabi-R-Joshi/DSA/tree/master/2974-minimum-number-game) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Kabi-R-Joshi/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2032-two-out-of-three](https://github.com/Kabi-R-Joshi/DSA/tree/master/2032-two-out-of-three) |
+| [2206-divide-array-into-equal-pairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/2206-divide-array-into-equal-pairs) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Kabi-R-Joshi/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Kabi-R-Joshi/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Kabi-R-Joshi/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -146,12 +148,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kabi-R-Joshi/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2032-two-out-of-three](https://github.com/Kabi-R-Joshi/DSA/tree/master/2032-two-out-of-three) |
+| [2206-divide-array-into-equal-pairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/2206-divide-array-into-equal-pairs) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Kabi-R-Joshi/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Kabi-R-Joshi/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting
 |  |
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2206-divide-array-into-equal-pairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/2206-divide-array-into-equal-pairs) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Kabi-R-Joshi/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
 |  |
