@@ -11,7 +11,7 @@
  */
 class FindElements
 {
-    set<int>st;
+    unordered_set<int>st;
     private:
     void solve(TreeNode* &root, int x)
     {
