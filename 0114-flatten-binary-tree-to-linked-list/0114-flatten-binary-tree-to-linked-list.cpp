@@ -10,35 +10,23 @@
  * };
  */
 class Solution{
-    private:
-    void put(TreeNode* root, vector<int>& arr)
-    {
-        if(root==NULL)
-        {
-            return;
-        }
-        arr.push_back(root->val);
-        put(root->left,arr);
-        put(root->right,arr);
-    }
 public:
     void flatten(TreeNode* root)
     {
-        if(root==NULL)
+        while(root!=NULL)
         {
-            return;
-        }
-        vector<int> ans;
-        put(root,ans);
-
-        root->val=ans[0];
-        root->left=NULL;
-        TreeNode* curr= root;
-        for(int i=1;i<ans.size();i++)
-        {
-            TreeNode* temp= new TreeNode(ans[i]);
-            curr->right=temp;
-            curr=curr->right;
+            if(root->left!=NULL)
+            {
+                TreeNode *temp=root->left;
+                while(temp->right!=NULL)
+                {
+                    temp=temp->right;
+                }
+                temp->right=root->right;
+                root->right=root->left;
+                root->left=NULL;
+            }
+            root=root->right;
         }
     }
 };
