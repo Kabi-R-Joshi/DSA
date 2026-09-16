@@ -2,21 +2,20 @@ class Solution {
 public:
     int findKthPositive(vector<int>& arr, int k) 
     {
-        int x=1;
-        int n=arr.size();
-        int i=0;
-        while(k)
+        int lo=0;
+        int hi=arr.size();
+        while(lo<hi)
         {
-            if(i<n&&  arr[i]==x)
+            int mid=lo+(hi-lo)/2;
+            if(arr[mid]-mid-1<k)
             {
-                i++;
+                lo=mid+1;
             }
             else
             {
-                k--;
+                hi=mid;
             }
-            x++;
         }
-        return x-1;
+        return hi+k;
     }
 };
