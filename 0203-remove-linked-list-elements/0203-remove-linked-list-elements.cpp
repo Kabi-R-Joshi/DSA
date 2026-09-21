@@ -16,24 +16,16 @@ public:
         {
             return NULL;
         }  
-        ListNode* prev=NULL;
-        ListNode* temp=head;
-        while(temp!=NULL)
+        while(head!=NULL && head->val==val)
         {
-            if(temp->val!=val)
-            {
-                prev=temp;
-                break;
-            }
-            temp=temp->next;
+            head=head->next;
         }
-        head=prev;
-        if(prev==NULL)
+        if(head==NULL)
         {
             return NULL;
         }
-        temp=head;
-        ListNode* nxt= prev->next;
+        ListNode* prev=head;
+        ListNode* nxt=head->next;
         while(nxt!=NULL)
         {
             if(nxt->val==val)
