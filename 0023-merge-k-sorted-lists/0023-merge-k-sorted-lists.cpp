@@ -31,8 +31,7 @@ public:
         ListNode* ansi=ans;
         for(int i=1;i<arr.size();i++)
         {
-            ListNode *x= new ListNode(arr[i]);
-            ansi->next=x;
+            ansi->next=new ListNode(arr[i]);
             ansi=ansi->next;
             
         }
