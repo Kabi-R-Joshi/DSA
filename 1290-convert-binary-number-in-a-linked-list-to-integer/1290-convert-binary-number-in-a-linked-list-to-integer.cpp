@@ -13,15 +13,19 @@ public:
     int getDecimalValue(ListNode* head) 
     {
         int ans=0;
-        string s="";
+        int x=0;
+        ListNode* temp=head;
+        while(temp!=NULL)
+        {
+            x++;
+            temp=temp->next;
+        }
+        x--;
         while(head!=NULL)
         {
-            s=to_string(head->val)+s;
+            ans+=(1<<x)*head->val;
             head=head->next;
-        }
-        for(int i=0;i<s.length();i++)
-        {
-            ans+=(1<<i)*(s[i]-'0');
+            x--;
         }
         return ans;
         
