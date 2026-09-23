@@ -15,7 +15,7 @@ public:
         vector<int> ans;
         while(mini<=maxi)
         {
-            if(!st.count(mini))
+            if(st.find(mini)==st.end())
             {
                 ans.push_back(mini);
             }
