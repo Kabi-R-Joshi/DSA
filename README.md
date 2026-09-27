@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Kabi-R-Joshi/DSA/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1927-sum-game](https://github.com/Kabi-R-Joshi/DSA/tree/master/1927-sum-game) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Kabi-R-Joshi/DSA/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Kabi-R-Joshi/DSA/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
 | [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kabi-R-Joshi/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Kabi-R-Joshi/DSA/tree/master/0013-roman-to-integer) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
