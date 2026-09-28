@@ -12,9 +12,9 @@ public:
             }
             else if(s[i]==')')
             {
+                ans=max(curr,ans);
                 curr--;
             }
-            ans=max(curr,ans);
         }
         return ans;
     }
