@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Kabi-R-Joshi/DSA/tree/master/0013-roman-to-integer) |
+| [0058-length-of-last-word](https://github.com/Kabi-R-Joshi/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
