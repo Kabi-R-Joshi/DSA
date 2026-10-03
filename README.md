@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Kabi-R-Joshi/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0152-maximum-product-subarray](https://github.com/Kabi-R-Joshi/DSA/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
+| [0152-maximum-product-subarray](https://github.com/Kabi-R-Joshi/DSA/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
 ## Matrix
