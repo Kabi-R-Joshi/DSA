@@ -10,34 +10,39 @@
  */
 class Solution 
 {
-    private:
-    void solve(vector<int>&arr, ListNode* head)
-    {
-        while(head!=NULL)
-        {
-            arr.push_back(head->val);
-            head=head->next;
-        }
-    }
+    // private:
+    // void solve(vector<int>&arr, ListNode* head)
+    // {
+    //     while(head!=NULL)
+    //     {
+    //         arr.push_back(head->val);
+    //         head=head->next;
+    //     }
+    // }
 public:
     ListNode* reverseBetween(ListNode* head, int left, int right) {
-        vector<int> arr;
-        solve(arr,head);
-        left--;
-        right--;
-        while(left<right)
+        // O(1) space
+        if(left==right)
         {
-            swap(arr[left],arr[right]);
-            left++;
-            right--;
+            return head;
         }
-        ListNode* ans=new ListNode(0);
-        ListNode* tail=ans;
-        for(int i=0;i<arr.size();i++)
+        ListNode* dummy=new ListNode(0);
+        dummy->next=head;
+        ListNode* temp=dummy;
+        for(int i=1;i<left;i++)
         {
-            tail->next= new ListNode(arr[i]);
-            tail=tail->next;
+            temp=temp->next;
         }
-        return ans->next;
+        ListNode* curr=temp->next;
+        for(int i=left;i<right;i++)
+        {
+            ListNode* ahead=curr->next;
+            curr->next=ahead->next;
+            ahead->next=temp->next;
+            temp->next=ahead;
+
+        }
+        return dummy->next;
+
     }
 };
