@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/0018-4sum) |
+| [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [0876-middle-of-the-linked-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kabi-R-Joshi/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/0018-4sum) |
+| [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Kabi-R-Joshi/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/Kabi-R-Joshi/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0092-reverse-linked-list-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/Kabi-R-Joshi/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
@@ -335,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Kabi-R-Joshi/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Kabi-R-Joshi/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 | [1382-balance-a-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1382-balance-a-binary-search-tree) |
 ## Design
 |  |
@@ -364,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Kabi-R-Joshi/DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
