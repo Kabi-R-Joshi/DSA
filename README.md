@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Kabi-R-Joshi/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kabi-R-Joshi/DSA/tree/master/0018-4sum) |
+| [0078-subsets](https://github.com/Kabi-R-Joshi/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Kabi-R-Joshi/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -217,11 +218,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Kabi-R-Joshi/DSA/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Kabi-R-Joshi/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/Kabi-R-Joshi/DSA/tree/master/0078-subsets) |
 | [0461-hamming-distance](https://github.com/Kabi-R-Joshi/DSA/tree/master/0461-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kabi-R-Joshi/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
