@@ -1,29 +1,23 @@
 class Solution {
 public:
-    int solve(vector<int>& nums, int target,vector<int>&dp)
+    int solve(vector<int>& nums, int target)
     {
-        if(target==0)
+        vector<unsigned int > dp(target+1,0);
+        dp[0]=1;
+        for(int i=1;i<=target;i++)
         {
-            return 1;
+            for(int j=0;j<nums.size();j++)
+            {
+                if(i-nums[j]>=0)
+                {
+                    dp[i]+=dp[i-nums[j]];
+                }
+            }
         }
-        if(target<0)
-        {
-            return 0;
-        }
-        if(dp[target]!=-1)
-        {
-            return dp[target];
-        }
-        int ways=0;
-        for(int i=0;i<nums.size();i++)
-        {
-            ways+=solve(nums,target-nums[i],dp);
-        }
-        return dp[target]=ways;
+        return dp[target];
     }
     int combinationSum4(vector<int>& nums, int target)
     {
-        vector<int>dp(target+1, -1);
-        return solve(nums,target,dp);
+        return solve(nums,target);
     }
 };
