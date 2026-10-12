@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/Kabi-R-Joshi/DSA/tree/master/0812-largest-triangle-area) |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Kabi-R-Joshi/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/Kabi-R-Joshi/DSA/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kabi-R-Joshi/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Kabi-R-Joshi/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Kabi-R-Joshi/DSA/tree/master/0486-predict-the-winner) |
 | [0746-min-cost-climbing-stairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/Kabi-R-Joshi/DSA/tree/master/1039-minimum-score-triangulation-of-polygon) |
 ## Matrix
 |  |
 | ------- |
@@ -362,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Kabi-R-Joshi/DSA/tree/master/0812-largest-triangle-area) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/Kabi-R-Joshi/DSA/tree/master/1039-minimum-score-triangulation-of-polygon) |
 ## String Matching
 |  |
 | ------- |
@@ -390,4 +393,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/0070-climbing-stairs) |
+## Triangulation
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/Kabi-R-Joshi/DSA/tree/master/1039-minimum-score-triangulation-of-polygon) |
 <!---LeetCode Topics End-->
