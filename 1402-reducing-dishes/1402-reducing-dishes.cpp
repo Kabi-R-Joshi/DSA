@@ -36,24 +36,24 @@ public:
     // DP Tabulation
 
 
-    int solveTab(vector<int>& satisfy, int time, int idx)
+    int solveTab(vector<int>& satisfy)
     {
         int n=satisfy.size();
-        vector<vector<int>>dp(n,vector<int>(n,0));
-        for(int i=n-1;i>=0;i--)
+        vector<vector<int>>dp(n+1,vector<int>(n+1,0));
+        for(int index=n-1;index>=0;index--)
         {
             int ans=INT_MIN;
-            for(int j=1;j<n;j++)
+            for(int time=index;time>=0;time--)
             {
-                int include=time*satisfy[idx]+dp[time+1][idx+1];
-                int exclude= dp[time][idx+1];
+                int include=(time+1)*satisfy[index]+dp[time+1][index+1];
+                int exclude= dp[time][index+1];
                 ans=max(include,exclude);
-                dp[i][j]=ans;
+                dp[time][index]=ans;
             }
         }
         
 
-        return dp[0][n-1];
+        return dp[0][0];
     }
 
 
@@ -61,7 +61,8 @@ public:
     {
         sort(satisfy.begin(),satisfy.end());
         // return solve(satisfy,1,0);
-        vector<vector<int>>dp(satisfy.size()+1,vector<int>(satisfy.size()+1,-1));
-        return solveMem(satisfy,1,0,dp);
+        // vector<vector<int>>dp(satisfy.size()+1,vector<int>(satisfy.size()+1,-1));
+        // return solveMem(satisfy,1,0,dp);
+        return solveTab(satisfy);
     }
 };
