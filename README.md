@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kabi-R-Joshi/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Kabi-R-Joshi/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1539-kth-missing-positive-number](https://github.com/Kabi-R-Joshi/DSA/tree/master/1539-kth-missing-positive-number) |
+| [1824-minimum-sideway-jumps](https://github.com/Kabi-R-Joshi/DSA/tree/master/1824-minimum-sideway-jumps) |
 | [2032-two-out-of-three](https://github.com/Kabi-R-Joshi/DSA/tree/master/2032-two-out-of-three) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kabi-R-Joshi/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/2206-divide-array-into-equal-pairs) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/Kabi-R-Joshi/DSA/tree/master/1039-minimum-score-triangulation-of-polygon) |
+| [1824-minimum-sideway-jumps](https://github.com/Kabi-R-Joshi/DSA/tree/master/1824-minimum-sideway-jumps) |
 ## Matrix
 |  |
 | ------- |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [1382-balance-a-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1382-balance-a-binary-search-tree) |
+| [1824-minimum-sideway-jumps](https://github.com/Kabi-R-Joshi/DSA/tree/master/1824-minimum-sideway-jumps) |
 | [1927-sum-game](https://github.com/Kabi-R-Joshi/DSA/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kabi-R-Joshi/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Kabi-R-Joshi/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
