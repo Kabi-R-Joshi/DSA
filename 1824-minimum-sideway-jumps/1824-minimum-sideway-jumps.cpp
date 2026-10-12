@@ -65,10 +65,50 @@ public:
 
 
 
+    //DP Tabulation
+
+
+    int solveTab(vector<int>& obstacles)
+    {
+        int n=obstacles.size()-1;
+        vector<vector<int>> dp(4,vector<int>(n+1,INT_MAX));
+        dp[0][n]=0;
+        dp[1][n]=0;
+        dp[2][n]=0;
+        dp[3][n]=0;
+        int ans=INT_MAX;
+        for(int position=n-1;position>=0;position--)
+        {
+            for(int lane=1;lane<=3;lane++)
+            {
+                if(obstacles[position+1]!=lane)
+                {
+                    dp[lane][position]=dp[lane][position+1];
+                }
+                else
+                {
+                    int ans=INT_MAX;
+                    for(int i=1;i<=3;i++)
+                    {
+                        if(i!=lane && obstacles[position]!= i)
+                        {
+                            ans=min(ans,1+dp[i][position+1]);
+                        }
+                    }
+                    dp[lane][position]=ans;
+                }
+            }
+        }
+        return min({dp[2][0],1+dp[1][0],1+dp[3][0]});
+
+    }
+
+
     int minSideJumps(vector<int>& obstacles) 
     {
-        vector<vector<int>> dp(4,vector<int> (obstacles.size(),-1));
+        // vector<vector<int>> dp(4,vector<int> (obstacles.size(),-1));
         // return solve(obstacles,2,0);
-        return solveMem(obstacles,2,0,dp);
+        // return solveMem(obstacles,2,0,dp);
+        return solveTab(obstacles);
     }
 };
