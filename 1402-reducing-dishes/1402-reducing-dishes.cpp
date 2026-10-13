@@ -67,7 +67,7 @@ public:
         for(int index=n-1;index>=0;index--)
         {
             int ans=INT_MIN;
-            for(int time=index;time>=0;time--)
+            for(int time=0;time<=index;time++)
             {
                 int include=(time+1)*satisfy[index]+next[time+1];
                 int exclude= next[time];
