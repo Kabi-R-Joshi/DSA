@@ -51,13 +51,38 @@ public:
     }
 
 
+    // DP Tabulation 
+
+    int Tab_recur(vector<vector<int>>& arr)
+    {
+        int n=arr.size();
+        vector<vector<int>> dp(n+1,vector<int>(n+1,0));
+        for(int curr=n-1;curr>=0;curr--)
+        {
+            for(int prev=curr-1;prev>=-1;prev--)
+            {
+                int take=0;
+                if(prev==-1 || check(arr[curr],arr[prev]))
+                {
+                    take+=arr[curr][2]+dp[curr+1][curr+1];
+                }
+                int not_take= 0+dp[curr+1][prev+1];
+                dp[curr][prev+1]= max(take,not_take);
+            }
+        }
+        return dp[0][0];
+    }
+
+
+
 
     int LIS(vector<vector<int>>& cuboids)
     {
         // return recur(cuboids,-1,0);
-        int n=cuboids.size();
-        vector<vector<int>> dp(n,vector<int>(n+1,-1));
-        return Mem_recur(cuboids,-1,0,dp);
+        // int n=cuboids.size();
+        // vector<vector<int>> dp(n,vector<int>(n+1,-1));
+        // return Mem_recur(cuboids,-1,0,dp);
+        return Tab_recur(cuboids);
     }
     int maxHeight(vector<vector<int>>& cuboids) {
         for(int i=0;i<cuboids.size();i++)
