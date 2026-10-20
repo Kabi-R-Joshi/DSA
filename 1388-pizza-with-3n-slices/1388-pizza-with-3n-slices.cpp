@@ -21,7 +21,7 @@ public:
     {
         int n=arr.size();
         vector<vector<int>> dp1(n+2, vector<int>(n+2,0));
-        vector<vector<int>> dp2(n+2, vector<int>(n+2,0));
+        // vector<vector<int>> dp2(n+2, vector<int>(n+2,0));
 
         for(int i=n-2;i>=0;i--)
         {
@@ -34,16 +34,17 @@ public:
         }
         int c1=dp1[0][n/3];
 
+        dp1=vector<vector<int>>(n+2,vector<int> (n+2,0));
         for(int i=n-1;i>=1;i--)
         {
             for(int j=1;j<=n/3;j++)
             {
-                int take = arr[i]+dp2[i+2][j-1];
-                int N_take= dp2[i+1][j];
-                dp2[i][j]=  max(take, N_take);
+                int take = arr[i]+dp1[i+2][j-1];
+                int N_take= dp1[i+1][j];
+                dp1[i][j]=  max(take, N_take);
             }
         }
-        int c2=dp2[1][n/3];
+        int c2=dp1[1][n/3];
         return max(c1,c2);
     }
     int maxSizeSlices(vector<int>& slices) 
