@@ -21,8 +21,8 @@ public:
         int n=slices.size();
         vector<vector<int>> dp1(n, vector<int>(n,-1));
         int c1=recur(0,n-2,slices,n/3,dp1);
-        dp1 = vector<vector<int>>(n, vector<int>(n, -1));
-        int c2=recur(1,n-1,slices,n/3,dp1);
+        vector<vector<int>> dp2(n, vector<int>(n,-1));
+        int c2=recur(1,n-1,slices,n/3,dp2);
         return max(c1,c2);
     }
 };
