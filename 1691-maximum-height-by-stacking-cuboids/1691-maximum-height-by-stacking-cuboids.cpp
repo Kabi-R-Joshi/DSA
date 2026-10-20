@@ -73,6 +73,28 @@ public:
         return dp[0][0];
     }
 
+    int SO_dp(vector<vector<int>>& cuboids)
+    {
+        int n=cuboids.size();
+        vector<int> cur(n+1,0);
+        vector<int> next(n+1,0);
+        for(int curr=n-1;curr>=0;curr--)
+        {
+            for(int prev=curr-1;prev>=-1;prev--)
+            {
+                int take=0;
+                if(prev==-1 || check(cuboids[curr],cuboids[prev]))
+                {
+                    take+=cuboids[curr][2]+next[curr+1];
+                }
+                int not_take= next[prev+1];
+                cur[prev+1]=max(take,not_take);
+            }
+            next=cur;
+        }
+        return next[0];
+    }
+
 
 
 
@@ -82,7 +104,8 @@ public:
         // int n=cuboids.size();
         // vector<vector<int>> dp(n,vector<int>(n+1,-1));
         // return Mem_recur(cuboids,-1,0,dp);
-        return Tab_recur(cuboids);
+        // return Tab_recur(cuboids);
+        return SO_dp(cuboids);
     }
     int maxHeight(vector<vector<int>>& cuboids) {
         for(int i=0;i<cuboids.size();i++)
