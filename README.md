@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kabi-R-Joshi/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Kabi-R-Joshi/DSA/tree/master/0152-maximum-product-subarray) |
 | [0354-russian-doll-envelopes](https://github.com/Kabi-R-Joshi/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0377-combination-sum-iv](https://github.com/Kabi-R-Joshi/DSA/tree/master/0377-combination-sum-iv) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kabi-R-Joshi/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Kabi-R-Joshi/DSA/tree/master/0152-maximum-product-subarray) |
 | [0354-russian-doll-envelopes](https://github.com/Kabi-R-Joshi/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0377-combination-sum-iv](https://github.com/Kabi-R-Joshi/DSA/tree/master/0377-combination-sum-iv) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [1382-balance-a-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1382-balance-a-binary-search-tree) |
 | [1388-pizza-with-3n-slices](https://github.com/Kabi-R-Joshi/DSA/tree/master/1388-pizza-with-3n-slices) |
