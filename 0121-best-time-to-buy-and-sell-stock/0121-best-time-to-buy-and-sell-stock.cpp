@@ -1,17 +1,18 @@
 class Solution {
 public:
+
+    int solve(int idx,vector<int> &arr,int mini,int maxi)
+    {
+        if(idx>=arr.size())
+        {
+            return maxi;
+        }
+        mini=min(arr[idx],mini);
+        maxi= max(maxi,arr[idx]-mini);
+        return solve(idx+1,arr,mini,maxi);
+    }
     int maxProfit(vector<int>& arr) 
     {
-        int cost=arr[0];
-        int profit=0;
-        for(int i=1;i<arr.size();i++)
-        {
-            if(arr[i]<cost)
-            {
-                cost=arr[i];
-            }
-            profit=max(profit,arr[i]-cost);
-        }
-        return profit;
+        return solve(0,arr,arr[0],0);
     }
 };
