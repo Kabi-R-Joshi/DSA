@@ -102,7 +102,6 @@ public:
     int solve_SO(vector<int>&prices)
     {
         int n=prices.size();
-        // vector<vector<vector<int>>>dp (n+1,vector<vector<int>>(2,vector<int>(3,0)));
         vector<vector<int>> curr(2,vector<int>(3,0));
         vector<vector<int>> next(2,vector<int>(3,0));
         for(int idx=n-1;idx>=0;idx--)
