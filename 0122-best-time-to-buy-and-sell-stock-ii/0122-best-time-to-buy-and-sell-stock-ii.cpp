@@ -124,6 +124,21 @@ public:
 
 
 
+    //  Iterative
+
+
+    int Iterative(vector<int>& prices)
+    {
+        int profit=0;
+        for(int i=0;i<prices.size()-1;i++)
+        {
+            if(prices[i+1]>prices[i])
+            {
+                profit+=prices[i+1]-prices[i];
+            }
+        }
+        return profit;
+    }
     int maxProfit(vector<int>& prices)
     {
         // int n=prices.size();
@@ -131,6 +146,8 @@ public:
         // return solve_Mem(prices,0,1,dp);
         // return solve_recur(prices,0,1);
         // return solve_Tab(prices);
-        return solve_SO(prices);
+        // return solve_SO(prices);
+
+        return Iterative(prices);
     }
 };
