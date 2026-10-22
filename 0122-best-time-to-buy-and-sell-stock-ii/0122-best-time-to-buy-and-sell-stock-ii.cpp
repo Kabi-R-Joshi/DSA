@@ -86,12 +86,51 @@ public:
         }
         return dp[0][1];
     }
+
+
+
+    //  DP Space Optimization
+
+
+    int solve_SO(vector<int>&prices)
+    {
+        int n=prices.size();
+        vector<int> curr(2,0);
+        vector<int> next(2,0);
+
+        for(int idx=n-1;idx>=0;idx--)
+        {
+            for(int buy=0;buy<=1;buy++)
+            {
+                int profit=0;
+                if(buy)
+                {
+                    int kin= -prices[idx]+ next[0];
+                    int Na_kin= 0 +next[1];
+                    profit=max(kin,Na_kin);
+                }
+                else
+                {
+                    int bech= +prices[idx]+ next[1];
+                    int Na_bech= 0 +next[0];
+                    profit=max(bech,Na_bech);
+                }
+                curr[buy]= profit;
+            }
+            next=curr;
+        }
+        return next[1];
+    }
+
+
+
     int maxProfit(vector<int>& prices)
     {
         // int n=prices.size();
         // vector<vector<int>> dp(n,vector<int>(2,-1));
         // return solve_Mem(prices,0,1,dp);
         // return solve_recur(prices,0,1);
-        return solve_Tab(prices);
+        // return solve_Tab(prices);
+        return solve_SO(prices);
     }
 };
