@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Kabi-R-Joshi/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Kabi-R-Joshi/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
+| [0090-subsets-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kabi-R-Joshi/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -273,12 +274,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/0022-generate-parentheses) |
 | [0077-combinations](https://github.com/Kabi-R-Joshi/DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Kabi-R-Joshi/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0090-subsets-ii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Kabi-R-Joshi/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Kabi-R-Joshi/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0090-subsets-ii) |
 | [0461-hamming-distance](https://github.com/Kabi-R-Joshi/DSA/tree/master/0461-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kabi-R-Joshi/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
