@@ -7,10 +7,11 @@ class Solution {
             ans.push_back(arr);
             return;
         }
-        solve(ans,arr,nums,index+1);
         arr.push_back(nums[index]);
         solve(ans,arr,nums,index+1);
         arr.pop_back();
+        solve(ans,arr,nums,index+1);
+        
     }
 public:
     vector<vector<int>> subsets(vector<int>& nums) 
