@@ -10,37 +10,40 @@
  */
 class Solution {
 public:
-    void put(vector<int>&arr, ListNode* head)
+    void reverse(ListNode* &head)
     {
+        ListNode* prev=NULL;
         while(head!=NULL)
         {
-            arr.push_back(head->val);
-            head=head->next;
+            ListNode* curr=head->next;
+            head->next=prev;
+            prev=head;
+            head=curr;
         }
+        head=prev ;
     }
     ListNode* removeNodes(ListNode* head) 
     {
-        vector<int> arr;
-        put(arr,head);
-        vector<int> ans;
-        int n=arr.size();
+        if(head==NULL || head->next==NULL)
+        {
+            return head;
+        }
+        reverse(head);
         int maxi=INT_MIN;
-        for(int i=arr.size()-1;i>=0;i--)
+        ListNode* ans=new ListNode(0);
+        ListNode* dummy=ans;
+        while(head!=NULL)
         {
-            if(arr[i]>=maxi)
+            if(head->val >=maxi)
             {
-                ans.push_back(arr[i]);
-                maxi=arr[i];
+                maxi=head->val;
+                dummy->next=new ListNode(head->val);
+                dummy=dummy->next;
             }
+            head=head->next;
         }
-
-        ListNode* dummy= new ListNode(0);
-        ListNode* anss= dummy;
-        for(int i=ans.size()-1;i>=0;i--)
-        {
-            anss->next=new ListNode(ans[i]);
-            anss=anss->next;
-        }
-        return dummy->next;
+        ans=ans->next;
+        reverse(ans);
+        return ans;
     }
 };
