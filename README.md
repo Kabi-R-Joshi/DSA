@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Kabi-R-Joshi/DSA/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Kabi-R-Joshi/DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Kabi-R-Joshi/DSA/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 | [0354-russian-doll-envelopes](https://github.com/Kabi-R-Joshi/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0377-combination-sum-iv](https://github.com/Kabi-R-Joshi/DSA/tree/master/0377-combination-sum-iv) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kabi-R-Joshi/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 ## Two Pointers
 |  |
 | ------- |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Kabi-R-Joshi/DSA/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 | [0538-convert-bst-to-greater-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -400,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Kabi-R-Joshi/DSA/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -480,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
