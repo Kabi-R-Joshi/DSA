@@ -21,6 +21,39 @@ public:
         }
         
     }
+
+    void bfs(vector<vector<int>>&visited , vector<vector<char>>&grid, int n , int m , int x , int y)
+    {
+        queue<pair<int,int>> q;
+        q.push({x,y});
+        while(!q.empty())
+        {
+            int i=q.front().first;
+            int j=q.front().second;
+            q.pop();
+
+            if(i+1<n && !visited[i+1][j] && grid[i+1][j]=='1')
+            {
+                visited[i+1][j]=1;
+                q.push({i+1,j});
+            }
+            if(i-1>=0 && !visited[i-1][j] && grid[i-1][j]=='1')
+            {
+                visited[i-1][j]=1;
+                q.push({i-1,j});
+            }
+            if(j-1>=0 && !visited[i][j-1] && grid[i][j-1]=='1')
+            {
+                visited[i][j-1]=1;
+                q.push({i,j-1});
+            }
+            if(j+1<m && !visited[i][j+1] && grid[i][j+1]=='1')
+            {
+                visited[i][j+1]=1;
+                q.push({i,j+1});
+            }
+        }  
+    }
     int numIslands(vector<vector<char>>& grid) 
     {
         int n=grid.size();
@@ -34,7 +67,7 @@ public:
                 if(!visited[i][j] && grid[i][j]=='1')
                 {
                     ans++;
-                    dfs(visited, grid, n, m, i,j);
+                    bfs(visited, grid, n, m, i,j);
                 }
             }
         }
