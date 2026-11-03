@@ -5,6 +5,7 @@ public:
         int n=grid.size();
         int m=grid[0].size();
         queue<pair<pair<int,int>, int>>q;
+        int cnt=0;
         vector<vector<int>>visited(n,vector<int> (m,0));
         for(int i=0;i<n;i++)
         {
@@ -14,6 +15,10 @@ public:
                 {
                     visited[i][j]=2;
                     q.push({{i,j},0});
+                }
+                if(grid[i][j]==1)
+                {
+                    cnt++;
                 }
             }
         }
@@ -36,18 +41,23 @@ public:
                 {
                     visited[nx][ny]=2;
                     q.push({{nx,ny},t+1});
+                    cnt--;
                 }
             }
         }
-        for(int i=0;i<n;i++)
+        // for(int i=0;i<n;i++)
+        // {
+        //     for(int j=0; j<m;j++)
+        //     {
+        //         if(visited[i][j]!=2 && grid[i][j]==1)
+        //         {
+        //             return -1;
+        //         }
+        //     }
+        // }
+        if(cnt>0)
         {
-            for(int j=0; j<m;j++)
-            {
-                if(visited[i][j]!=2 && grid[i][j]==1)
-                {
-                    return -1;
-                }
-            }
+            return -1;
         }
         return ans;
     }
