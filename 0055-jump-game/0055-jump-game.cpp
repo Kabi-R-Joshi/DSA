@@ -70,13 +70,32 @@ public:
         }
         return dp[0];
     }
+
+
+    // Space Optimization 
+
+    bool solve_SO(vector<int> &nums)
+    {
+        int maxi=0;
+        int n=nums.size();
+        for(int i=0;i<n;i++)
+        {
+            if(i>maxi)
+            {
+                return false;
+            }
+            maxi=max(maxi, nums[i]+i);
+        }
+        return true;
+    }
     bool canJump(vector<int>& nums)
     {
         
-        int n=nums.size();
-        vector<int> dp(n+1,-1);
+        // int n=nums.size();
+        // vector<int> dp(n+1,-1);
         // return solve(nums,0,n);
         // return solve_Mem(nums,0,n,dp);
-        return solve_Tab(nums,n);
+        // return solve_Tab(nums,n);
+        return solve_SO(nums);
     }
 };
