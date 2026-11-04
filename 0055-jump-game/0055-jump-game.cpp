@@ -85,6 +85,10 @@ public:
                 return false;
             }
             maxi=max(maxi, nums[i]+i);
+            if(maxi>=n)
+            {
+                return true;
+            }
         }
         return true;
     }
