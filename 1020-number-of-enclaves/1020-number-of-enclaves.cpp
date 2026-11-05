@@ -27,9 +27,6 @@ public:
             {
                 dfs(grid,visited,i,0 , n, m);
             }
-        }
-        for(int i=0;i<n;i++)
-        {
             if(grid[i][m-1]==1 && !visited[i][m-1])
             {
                 dfs(grid,visited,i,m-1 , n, m);
@@ -41,9 +38,6 @@ public:
             {
                 dfs(grid,visited,0,i , n, m);
             }
-        }
-        for(int i=0;i<m;i++)
-        {
             if(grid[n-1][i]==1 && !visited[n-1][i])
             {
                 dfs(grid,visited,n-1,i , n, m);
