@@ -11,7 +11,7 @@
  */
 class Solution {
 public:
-    void solve(vector<vector<int>>&ans, vector<int>&put, TreeNode* root , int t)
+    void solve(vector<vector<int>>&ans, vector<int>put, TreeNode* root , int t)
     {
         if(root==NULL)
         {
@@ -25,7 +25,6 @@ public:
         }
         solve(ans,put,root->left,t);
         solve(ans,put,root->right,t);
-        put.pop_back();
     }
     vector<vector<int>> pathSum(TreeNode* root, int targetSum) 
     {
