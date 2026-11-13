@@ -10,15 +10,21 @@ class Solution {
 public:
     bool hasCycle(ListNode *head) {
         int x=0;
-        
-        while(head!=NULL)
+        if(head==NULL || head -> next== NULL )
         {
-            head=head->next;
-            x++;
-            if(x>100005)
+            return false;
+        }
+        ListNode* slow=head;
+        ListNode* fast=head;
+        while(fast!=NULL && fast->next!=NULL)
+        {
+            slow=slow->next;
+            fast=fast->next->next;
+            if(slow == fast)
             {
                 return true;
             }
+
         }
         return false;
     }
