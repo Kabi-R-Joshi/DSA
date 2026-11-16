@@ -15,7 +15,6 @@ public:
         while(s.length()>k)
         {
             int n=s.length();
-            string p="";
             int i=0;
             string r="";
             while(i<n)
