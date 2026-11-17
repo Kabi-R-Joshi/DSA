@@ -9,31 +9,23 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-class Solution 
-{
-    private:
-    bool solve(TreeNode* root, TreeNode* &prev)
+class Solution {
+public:
+    bool solve(TreeNode* root , long long maxi, long long mini)
     {
         if(root==NULL)
         {
             return true;
         }
-        if(solve(root->left,prev)==false)
+        if(!(mini<root->val && maxi>root->val))
         {
             return false;
         }
-        if(prev!=NULL && root->val<=prev->val)
-        {
-            return false;
-        }
-        prev=root;
-        return solve(root->right,prev);
-
+        return solve(root->left, root->val, mini) && solve(root->right, maxi, root->val);
     }
-public:
     bool isValidBST(TreeNode* root) 
     {
-        TreeNode* prev=NULL;
-        return solve(root,prev); 
+        return solve(root, 1e18, -1e18);
+        
     }
 };
