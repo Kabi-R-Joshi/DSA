@@ -410,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Kabi-R-Joshi/DSA/tree/master/0733-flood-fill) |
+| [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/Kabi-R-Joshi/DSA/tree/master/1020-number-of-enclaves) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Kabi-R-Joshi/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Kabi-R-Joshi/DSA/tree/master/0733-flood-fill) |
+| [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/Kabi-R-Joshi/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Kabi-R-Joshi/DSA/tree/master/1020-number-of-enclaves) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -550,8 +552,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0141-linked-list-cycle) |
+## Topological Sort
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
