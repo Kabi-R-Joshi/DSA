@@ -32,17 +32,46 @@ public:
             adj[v].push_back(u);
         }
         vector<int> visited(n,0);
-        vector<int> path(n,0);
+        vector<int>indegree(n,0);
         for(int i=0;i<n;i++)
         {
-            if(!visited[i])
+            for(auto it: adj[i])
             {
-                if(dfs(visited, path , adj, i))
+                indegree[it]++;
+            }
+        }
+        queue<int> q;
+        for(int i=0;i<n;i++)
+        {
+            if(indegree[i]==0)
+            {
+                q.push(i);
+                visited[i]=1;
+            }
+        }
+        int cnt=0;
+        while(!q.empty())
+        {
+            int x=q.front();
+            q.pop();
+            cnt++;
+            for(auto it: adj[x])
+            {
+                if(!visited[it])
                 {
-                    return false;
+                    indegree[it]--;
+                    if(indegree[it]==0)
+                    {
+                        q.push(it);
+                    }
                 }
             }
         }
-        return true;
+        if(cnt==n)
+        {
+            return true;
+        }
+        return false;
+
     }
 };
