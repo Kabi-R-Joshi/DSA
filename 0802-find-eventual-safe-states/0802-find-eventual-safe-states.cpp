@@ -1,45 +1,42 @@
 class Solution {
 public:
-    bool dfs(vector<int>&visited, vector<vector<int>> &graph, vector<int> &path, int n , int idx)
+    vector<int> eventualSafeNodes(vector<vector<int>>& graph) 
     {
-        path[idx]=1;
-        visited[idx]=1;
-        for(auto it: graph[idx])
+        int n=graph.size();
+        vector<int> ans;
+        queue<int> q;
+        vector<int> indegree(n,0);
+        vector<vector<int>> adj(n);
+        for(int i=0;i<n;i++)
         {
-            if(!visited[it])
+            for(auto it: graph[i])
             {
-                if(dfs(visited, graph , path , n, it))
+                adj[it].push_back(i);
+                indegree[i]++;
+            }
+        }
+        for(int i=0;i<n;i++)
+        {
+            if(indegree[i]==0)
+            {
+                q.push(i);
+            }
+        }
+        while(!q.empty())
+        {
+            int node=q.front();
+            q.pop();
+            ans.push_back(node);
+            for(auto it : adj[node])
+            {
+                indegree[it]--;
+                if(indegree[it]==0)
                 {
-                    return true;
+                    q.push(it);
                 }
             }
-            else if(path[it])
-            {
-                return true;
-            }
         }
-        path[idx]=0;
-        return false;
-    }
-    vector<int> eventualSafeNodes(vector<vector<int>>& graph) {
-        int n=graph.size();
-        vector<int> visited(n,0);
-        vector<int> path(n,0);
-        for(int i=0;i<n;i++)
-        {
-            if(!visited[i])
-            {
-                if(dfs(visited,graph , path , n , i));
-            }
-        }
-        vector<int> ans;
-        for(int i=0;i<n;i++)
-        {
-            if(path[i]==0)
-            {
-                ans.push_back(i);
-            }
-        }
+        sort(ans.begin(),ans.end());
         return ans;
     }
 };
