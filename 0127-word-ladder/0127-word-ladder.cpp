@@ -1,7 +1,7 @@
 class Solution {
 public:
     int ladderLength(string beginWord, string endWord, vector<string>& wordList) {
-        unordered_set<string> st;
+        set<string> st;
         for(auto it : wordList)
         {
             st.insert(it);
