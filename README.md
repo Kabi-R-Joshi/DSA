@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Kabi-R-Joshi/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
+| [0127-word-ladder](https://github.com/Kabi-R-Joshi/DSA/tree/master/0127-word-ladder) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kabi-R-Joshi/DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Kabi-R-Joshi/DSA/tree/master/0013-roman-to-integer) |
+| [0127-word-ladder](https://github.com/Kabi-R-Joshi/DSA/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0141-linked-list-cycle) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Kabi-R-Joshi/DSA/tree/master/0102-binary-tree-level-order-traversal) |
+| [0127-word-ladder](https://github.com/Kabi-R-Joshi/DSA/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Kabi-R-Joshi/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Kabi-R-Joshi/DSA/tree/master/0207-course-schedule) |
@@ -578,4 +581,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Kabi-R-Joshi/DSA/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Kabi-R-Joshi/DSA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
