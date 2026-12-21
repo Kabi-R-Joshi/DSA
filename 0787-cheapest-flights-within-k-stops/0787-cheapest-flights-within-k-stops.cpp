@@ -16,9 +16,9 @@ public:
         dist[src]=0;
         while(!pq.empty())
         {
-            int node=pq.front().second.first;
-            int wt=pq.front().first;
-            int step=pq.front().second.second;
+            int node= pq.front().second.first;
+            int wt= pq.front().first;
+            int step= pq.front().second.second;
             pq.pop();
             if(step>k)
             {
@@ -43,3 +43,7 @@ public:
 
     }
 };
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
