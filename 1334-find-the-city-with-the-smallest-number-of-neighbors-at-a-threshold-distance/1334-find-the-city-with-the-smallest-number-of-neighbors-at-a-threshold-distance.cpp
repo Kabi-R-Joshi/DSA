@@ -22,7 +22,7 @@ public:
             {
                 for(int j=0;j<n;j++)
                 {
-                    if(mat[i][k]!=1e8 && mat[k][j]!=1e8)
+                    // if(mat[i][k]!=1e8 && mat[k][j]!=1e8)
                         mat[i][j]=min(mat[i][j], mat[i][k]+mat[k][j]);
                 }
             }
