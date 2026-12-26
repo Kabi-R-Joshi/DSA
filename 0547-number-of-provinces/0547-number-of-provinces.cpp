@@ -5,8 +5,8 @@ public:
         visited[node]=1;
         for(int i=1;i<=n;i++)
         {
-            if(i==node)
-                continue;
+            // if(i==node)
+            //     continue;
             if(isConnected[node-1][i-1] == 1 && !visited[i])
             {
                 dfs(isConnected, visited, i, n);
