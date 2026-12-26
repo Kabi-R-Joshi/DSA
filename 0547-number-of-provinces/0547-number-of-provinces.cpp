@@ -1,29 +1,59 @@
 class Solution {
 public:
-    void dfs(vector<vector<int>>& isConnected, vector<int>& visited, int node, int n)
+    int findparent(int x,vector<int>& parent)
     {
-        visited[node]=1;
-        for(int i=1;i<=n;i++)
+        if(parent[x]==x)
         {
-            // if(i==node)
-            //     continue;
-            if(isConnected[node-1][i-1] == 1 && !visited[i])
-            {
-                dfs(isConnected, visited, i, n);
-            }
+            return x;
+        }
+        return parent[x]=findparent(parent[x], parent);
+    }
+    void Union(int i, int j, vector<int>&parent, vector<int> &rank)
+    {
+        int u=findparent(i,parent);
+        int v=findparent(j,parent);
+        if(u==v)
+        {
+            return;
+        }
+        if(rank[u]<rank[v])
+        {
+            parent[u]=v;
+        }
+        else if(rank[u]>rank[v])
+        {
+            parent[v]=u;
+        }
+        else
+        {
+            parent[u]=v;
+            rank[v]++;
         }
     }
+
     int findCircleNum(vector<vector<int>>& isConnected) 
     {
         int n=isConnected.size();
-        vector<int> visited(n+1,0);
-        int ans=0;
-        for(int i=1;i<=n;i++)
+        vector<int> parent(n);
+        vector<int> rank(n,0);
+        for(int i=0;i<n;i++)
         {
-            if(!visited[i])
+            parent[i]=i;
+        }
+        for(int i=0;i<n;i++)
+        {
+            for(int j=0;j<n;j++)
+            {
+                if(isConnected[i][j]==1)
+                    Union(i,j,parent,rank);
+            }
+        }
+        int ans=0;
+        for(int i=0;i<n;i++)
+        {
+            if(findparent(i,parent)==i)
             {
                 ans++;
-                dfs(isConnected, visited,i,n);
             }
         }
         return ans;
