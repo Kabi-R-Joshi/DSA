@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Kabi-R-Joshi/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Kabi-R-Joshi/DSA/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Kabi-R-Joshi/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 | [0354-russian-doll-envelopes](https://github.com/Kabi-R-Joshi/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [0826-most-profit-assigning-work](https://github.com/Kabi-R-Joshi/DSA/tree/master/0826-most-profit-assigning-work) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Kabi-R-Joshi/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Kabi-R-Joshi/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Kabi-R-Joshi/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Kabi-R-Joshi/DSA/tree/master/0067-add-binary) |
 | [0127-word-ladder](https://github.com/Kabi-R-Joshi/DSA/tree/master/0127-word-ladder) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [0940-distinct-subsequences-ii](https://github.com/Kabi-R-Joshi/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Kabi-R-Joshi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kabi-R-Joshi/DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Kabi-R-Joshi/DSA/tree/master/0146-lru-cache) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [2032-two-out-of-three](https://github.com/Kabi-R-Joshi/DSA/tree/master/2032-two-out-of-three) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Kabi-R-Joshi/DSA/tree/master/2206-divide-array-into-equal-pairs) |
@@ -438,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Kabi-R-Joshi/DSA/tree/master/0207-course-schedule) |
 | [0538-convert-bst-to-greater-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Kabi-R-Joshi/DSA/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kabi-R-Joshi/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
@@ -490,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Kabi-R-Joshi/DSA/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/Kabi-R-Joshi/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Kabi-R-Joshi/DSA/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kabi-R-Joshi/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Kabi-R-Joshi/DSA/tree/master/0802-find-eventual-safe-states) |
@@ -582,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Kabi-R-Joshi/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Kabi-R-Joshi/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Kabi-R-Joshi/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/Kabi-R-Joshi/DSA/tree/master/0721-accounts-merge) |
 | [1020-number-of-enclaves](https://github.com/Kabi-R-Joshi/DSA/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Kabi-R-Joshi/DSA/tree/master/1267-count-servers-that-communicate) |
 ## Graph Theory
