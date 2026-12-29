@@ -294,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Kabi-R-Joshi/DSA/tree/master/0013-roman-to-integer) |
 | [0127-word-ladder](https://github.com/Kabi-R-Joshi/DSA/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Kabi-R-Joshi/DSA/tree/master/0146-lru-cache) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0141-linked-list-cycle](https://github.com/Kabi-R-Joshi/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Kabi-R-Joshi/DSA/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/Kabi-R-Joshi/DSA/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/Kabi-R-Joshi/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
@@ -516,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Kabi-R-Joshi/DSA/tree/master/0146-lru-cache) |
 | [0705-design-hashset](https://github.com/Kabi-R-Joshi/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kabi-R-Joshi/DSA/tree/master/0706-design-hashmap) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Kabi-R-Joshi/DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -635,4 +638,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Kabi-R-Joshi/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Kabi-R-Joshi/DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
