@@ -38,13 +38,13 @@ public:
         // }
         // n++;
         // m++;
-        int n=stones.size();
-        vector<int> parent(n);
-        vector<int> size(n,1);
-        for(int i=0;i<n;i++)
-        {
-            parent[i]=i;
-        }
+        // int n=stones.size();
+        // vector<int> parent(n);
+        // vector<int> size(n,1);
+        // for(int i=0;i<n;i++)
+        // {
+        //     parent[i]=i;
+        // }
         // vector<vector<int>>grid(n, vector<int>(m,0));
         // for(int i=0;i<stones.size();i++)
         // {
@@ -52,24 +52,60 @@ public:
         //     int y=stones[i][1];
         //     grid[x][y]=1;
         // }
-        for(int i=0;i<n;i++)
+        // for(int i=0;i<n;i++)
+        // {
+        //     for(int j=0;j<n;j++)
+        //     {
+        //         if(stones[i][0] == stones[j][0] || stones[i][1] == stones[j][1])
+        //         {
+        //             Union(i, j, parent, size);
+        //         }
+        //     }
+        // }
+        // int ans=0;
+        // for(int i=0;i<n;i++)
+        // {
+        //     if(parent[i]==i)
+        //     {
+        //         ans+=size[i]-1;
+        //     }
+        // }
+        // return ans;
+
+
+        int n=0;
+        int m=0;
+        for(int i=0;i<stones.size();i++)
         {
-            for(int j=0;j<n;j++)
-            {
-                if(stones[i][0] == stones[j][0] || stones[i][1] == stones[j][1])
-                {
-                    Union(i, j, parent, size);
-                }
-            }
+            n=max(n,stones[i][0]);
+            m=max(m,stones[i][1]);
+        }
+        n++;
+        m++;
+        vector<int> parent(n+m+1);
+        vector<int> size(n+m+1,1);
+        for(int i=0;i<n+m+1;i++)
+        {
+            parent[i]=i;
+        }
+        set<int> st;
+        for(int i=0;i<stones.size();i++)
+        {
+            int row=stones[i][0];
+            int col=stones[i][1]+n;
+            Union(row,col, parent, size);
+            st.insert(row);
+            st.insert(col);
         }
         int ans=0;
-        for(int i=0;i<n;i++)
+        for(auto it : st)
         {
-            if(parent[i]==i)
+            if(findParent(it,parent)==it)
             {
-                ans+=size[i]-1;
+                ans++;
             }
         }
+        ans=stones.size()-ans;
         return ans;
     }
 };
